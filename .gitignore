@@ -1,0 +1,13 @@
+# Ignore raw data
+data/
+
+# Ignore databases
+*.db
+*.sqlite
+
+# Ignore Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Ignore system files
+Thumbs.db
+.DS_Store
